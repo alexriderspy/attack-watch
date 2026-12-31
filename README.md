@@ -30,7 +30,7 @@ The points were picked on December only. January was kept away until the end.
 
 ## Results of the AI detective (qwen2.5:7b)
 
-23 computers: 8 loud attackers, 8 quiet ones, 7 real people. 20 of 23 verdicts were right. 3 reports had a wrong number the first time, and `check_report` caught all 3. It called two quiet attackers a real person, and one real person an attacker, so a person decides.
+24 computers: 8 loud attackers, 8 quiet ones, 8 real people. 20 of 24 verdicts were right. 3 reports had a wrong number the first time, and `check_report` caught all 3. It called two quiet attackers a real person, and two real people attackers, so a person decides.
 
 An "attacker" here is a computer that typed wrong passwords and never got in. This is a learning project, only for defence.
 
